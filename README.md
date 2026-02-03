@@ -5,7 +5,7 @@ I’m a Full-Stack Developer who loves crafting delightful user experiences back
 With training from Le Wagon (AI Software Development) and a PGDDS from IIIT-Bangalore, I bring a complete end-to-end engineering mindset:
 ✨ I design it. Build it. Deploy it. Optimize it.
 
-🔧 Tech Stack I Love Working With
+Tech Stack I Love Working With
 🎨 Frontend
 ⚛️ React
 🔥 JavaScript (ES6+)
